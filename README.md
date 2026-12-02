@@ -4,10 +4,11 @@
 
 ## 📖 About me
 
-* 💻 3rd year Systems Engineering student at UNER FCAD
-* 🎨 Interested in software development and problem solving
-* 📚 Academic background in programming, databases and analysis
-* 🌱 Currently working with TypeScript, React and Node.js
+* 🎓 **Software Development Technician** (UNER FCAD, 2026) and Systems Engineering student
+* 💻 Backend-focused full-stack developer working with **NestJS, PostgreSQL and TypeScript**
+* 🧱 Comfortable on the frontend too: React, TanStack Query and Tailwind CSS
+* 🧪 Testing with Vitest, containers with Docker, CI with GitHub Actions
+* 🌱 Currently building **CRM-Rami**, a CRM for a motorcycle dealership
 
 ## ⚡ GitHub Stats
 
@@ -53,58 +54,64 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/Exequiel-Ansaldi/sistema-escolar"><b>School Management System</b></a></td>
-      <td>Full-stack school management: courses, enrollments and roles</td>
+      <td>Students, teachers, courses, attendance and grades, with JWT role-based access. Deployed on Render</td>
       <td>TypeScript, NestJS, Prisma, React & PostgreSQL</td>
     </tr>
     <tr>
       <td><a href="https://github.com/Exequiel-Ansaldi/SmartRoute"><b>SmartRoute</b></a></td>
-      <td>Route optimization over a real road graph with interactive dashboard</td>
+      <td>Shortest-path route optimization over the real road network of Concordia, modeled as a graph</td>
       <td>Python</td>
     </tr>
     <tr>
       <td><a href="https://github.com/raynarg/SIU-FCAD"><b>SIU-FCAD</b></a></td>
-      <td>Web app for managing enrollments, courses and students</td>
+      <td>Team project for Programming 4 (UNER FCAD): web app for course enrollment management</td>
       <td>JavaScript, Node.js, Express & PostgreSQL</td>
     </tr>
     <tr>
       <td><a href="https://github.com/Exequiel-Ansaldi/POO-proyecto"><b>Restaurant Management System</b></a></td>
-      <td>OOP, UML modeling, reservations, roles, business logic</td>
+      <td>OOP design with UML modeling: reservations, roles and business rules</td>
       <td>Java</td>
     </tr>
     <tr>
       <td><a href="https://github.com/Exequiel-Ansaldi/estructuras-de-datos"><b>Data Structures Practices</b></a></td>
-      <td>Recursion, lists, algorithms</td>
+      <td>Recursion, linked lists, sorting and searching algorithms</td>
       <td>Python</td>
     </tr>
     <tr>
       <td><a href="https://github.com/Exequiel-Ansaldi/TRANSCRIPCION"><b>Text Processing Tools</b></a></td>
-      <td>File handling & string processing</td>
+      <td>File handling and string processing utilities</td>
       <td>Python</td>
     </tr>
     <tr>
       <td><a href="https://github.com/Exequiel-Ansaldi/ejercicios"><b>Utility Programs</b></a></td>
-      <td>Problem solving exercises</td>
+      <td>Problem-solving exercises across languages</td>
       <td>Python & Java</td>
     </tr>
   </tbody>
 </table>
 
+> 🔒 **Also building — CRM-Rami** (private): a CRM for a motorcycle dealership. NestJS 12 + TypeORM + PostgreSQL API with migrations, Swagger and Vitest, plus a React 19 + TanStack Query frontend. Happy to walk through it in an interview.
+
 ## 👨‍💻 Languages and Tools:
 
 <p>
-  <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png">
-  <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/java/java.png">
   <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/typescript/typescript.png">
   <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png">
-  <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/react/react.png">
-  <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/nodejs/nodejs.png">
+  <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png">
+  <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/java/java.png">
   <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg">
+  <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/nodejs/nodejs.png">
+  <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/react/react.png">
+  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg">
+  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg">
   <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
+  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg">
+  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg">
+  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg">
+  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg">
   <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png">
   <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/github/github.png">
   <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/linux/linux.png">
   <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/visual-studio-code/visual-studio-code.png">
   <img height="28" src="https://raw.githubusercontent.com/github/explore/main/topics/intellij-idea/intellij-idea.png">
-  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg">
-  <img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vagrant/vagrant-original.svg">
 </p>
